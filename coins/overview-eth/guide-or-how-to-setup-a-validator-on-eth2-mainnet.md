@@ -626,6 +626,10 @@ Sign up for an API access key at [https://infura.io/](https://infura.io/)
 Alternatively use a free Ethereum node at [https://ethereumnodes.com/](https://ethereumnodes.com/)
 {% endhint %}
 
+{% hint style="info" %}
+**Benchmarking third-party RPCs:** If you're using an external RPC as fallback, compare providers at [OpenChainBench](https://openchainbench.com) — continuously-updated latency and reliability rankings, free and open-source.
+{% endhint %}
+
 ## Nimbus Specific Configuration
 
 1. When creating your systemd's **unit file**, update the `--web-url` parameter with this endpoint.
